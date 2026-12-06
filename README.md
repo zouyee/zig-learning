@@ -77,6 +77,7 @@ The main documentation is always the best beginning, so if you haven't read it y
 * [Can Zig Beat Unity's Burst Compiler?](https://youtu.be/EHeZN_I45EQ) - git-amend benchmarks Zig against Unity's Burst compiler
 * [Pushing CSV to the Limits](https://www.youtube.com/watch?v=f1wETGXJ2Fw) - Peyman Mortazavi's Zigtoberfest 2026 talk on high-performance CSV parsing in Zig
 * [Zig 0.17 Release Notes — TLDR Highlights](https://www.youtube.com/watch?v=yWZxuZoH3j0) - A short rundown of the Zig 0.17 release highlights
+* [Lock-free data structures in Zig](https://www.youtube.com/watch?v=TJrgOTj0zmI) - Lukas Pietzschmann's talk on designing and implementing lock-free data structures in Zig
 
 ### Playlists
 
@@ -84,6 +85,7 @@ The main documentation is always the best beginning, so if you haven't read it y
 
 ### Presentations
 
+* 2026-12-04 - [Zig Devlog: Package Conflict Management and Build System Documentation](https://ziglang.org/devlog/2026/) - Andrew Kelley on dependency conflict resolution (selection vs. namespacing/exemption), maker-process refactors, and official build system documentation
 * 2026-11-06 - [Libghostty 1.0](https://mitchellh.com/writing/libghostty-1-0) - `libghostty-vt` reaches 1.0 with a stable C ABI; already powers the terminal in JetBrains IDEs (12.5M+ users) and has bindings for Rust, Go, Swift, Python, and more
 * 2026-11-03 - [Zig 0.17.1 Released](https://ziglang.org/news/0.17.1-released/) - Bug fix release addressing 57+ issues reported after the 0.17.0 release
 * 2026-10-24 - [Zig Devlog: Partial Operator Precedence](https://ziglang.org/devlog/2026/) - Confusing operator combinations no longer have default precedence (proposal #114 lands); `zig fmt --upgrade` migrates automatically
@@ -134,6 +136,7 @@ Older podcasts (2024 and earlier) have been moved to the [archive](archive/).
 * [A Terminal Protocol for Program Status (OSC 7501)](https://mitchellh.com/writing/program-status-osc7501) - Mitchell Hashimoto proposes a new terminal escape protocol for reporting program status
 * [Migrating cmdtest from Zig 0.15 to 0.16](https://probablyrevert.com/blog/2026-06-23-migrating-cmdtest-zig-015-to-016) - Hands-on migration notes: explicit `Io` parameters, `process.spawn`, `MultiReader`, and the `std.process.Init` struct
 * [Avoid Public Functions Calling Other Public Functions](https://matklad.github.io/2026/10/29/pub-calls-pub.html) - matklad on API layering in TigerStyle codebases: keep public functions as thin entry points that delegate to internal implementations
+* [Precedence levels are dead; long live precedence sets](https://www.corsix.org/content/precedence-levels-are-dead) - Deep dive into Zig's parser overhaul replacing linear precedence levels with bitwise precedence sets
 
 ## Best Practices/Style Guides
 
@@ -406,14 +409,14 @@ See repos [nrdmn/awesome-zig](https://github.com/nrdmn/awesome-zig) & [zigcc/awe
 
 ## Weekly Zig Startup Jobs
 
-Verified open startup roles involving Zig for **2026-W48**. Availability and location requirements can change; confirm the details at the linked source. This list is reviewed weekly, and closed roles are removed.
+Verified open startup roles involving Zig for **2026-W49**. Availability and location requirements can change; confirm the details at the linked source. This list is reviewed weekly, and closed roles are removed.
 
 | Startup | Zig-related role | Work model | Location | Link / X | Verified |
 | --- | --- | --- | --- | --- | --- |
-| Blacksmith | Senior Systems Engineer (Zig is one of several accepted systems languages) | Onsite | New York City, 5 days/week | [Official posting](https://jobs.ashbyhq.com/Blacksmith/7f13567d-a9ab-4231-b439-99b84584257f) | 2026-11-25 |
-| Lightpanda | Senior Software Engineer - System Programming (Zig/C++) | Remote | Paris or EU (Remote) | [Official posting](https://lightpanda.io/jobs/senior-software-engineer_system-programming) | 2026-11-25 |
-| MatX | Software Engineer - Kernels (Zig is one of several accepted languages; the primary stack is Rust) | Hybrid | Mountain View, CA, 3 days/week | [Official posting](https://jobs.ashbyhq.com/matx/8b70cc48-860a-45e9-9683-513a17e6f3d9) | 2026-11-25 |
-| Syndica | Senior Software Engineer (Zig/Rust) | Remote | Not specified | [Official posting](https://jobs.ashbyhq.com/syndica/15ab4e32-0f32-41a0-b8b0-16b6518158e9) | 2026-11-25 |
+| Blacksmith | Senior Systems Engineer (Zig is one of several accepted systems languages) | Onsite | New York City, 5 days/week | [Official posting](https://jobs.ashbyhq.com/Blacksmith/7f13567d-a9ab-4231-b439-99b84584257f) | 2026-12-06 |
+| Lightpanda | Senior Software Engineer - System Programming (Zig/C++) | Remote | Paris or EU (Remote) | [Official posting](https://lightpanda.io/jobs/senior-software-engineer_system-programming) | 2026-12-06 |
+| MatX | Software Engineer - Kernels (Zig is one of several accepted languages; the primary stack is Rust) | Hybrid | Mountain View, CA, 3 days/week | [Official posting](https://jobs.ashbyhq.com/matx/8b70cc48-860a-45e9-9683-513a17e6f3d9) | 2026-12-06 |
+| Syndica | Senior Software Engineer (Zig/Rust) | Remote | Not specified | [Official posting](https://jobs.ashbyhq.com/syndica/15ab4e32-0f32-41a0-b8b0-16b6518158e9) | 2026-12-06 |
 
 ## Connection
 
