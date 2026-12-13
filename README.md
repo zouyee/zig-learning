@@ -78,6 +78,8 @@ The main documentation is always the best beginning, so if you haven't read it y
 * [Pushing CSV to the Limits](https://www.youtube.com/watch?v=f1wETGXJ2Fw) - Peyman Mortazavi's Zigtoberfest 2026 talk on high-performance CSV parsing in Zig
 * [Zig 0.17 Release Notes — TLDR Highlights](https://www.youtube.com/watch?v=yWZxuZoH3j0) - A short rundown of the Zig 0.17 release highlights
 * [Lock-free data structures in Zig](https://www.youtube.com/watch?v=TJrgOTj0zmI) - Lukas Pietzschmann's talk on designing and implementing lock-free data structures in Zig
+* [State of the (Tagged) Union Address by Andrew Kelley](https://www.youtube.com/watch?v=zwi5b5xSsKA) - Andrew Kelley's Systems Distributed 2026 keynote on Zig's toolchain progress, "Dependency Zero", and the road to 1.0
+* [From 250MB Chromium to 441KB Zig on a Pi Zero](https://www.youtube.com/watch?v=1CrYFax4d2c) - Rene Schallner's Zigtoberfest 2026 talk on replacing a Chromium kiosk with a 441KB Zig + SDL2 renderer on a Raspberry Pi Zero
 
 ### Playlists
 
@@ -85,6 +87,7 @@ The main documentation is always the best beginning, so if you haven't read it y
 
 ### Presentations
 
+* 2026-12-09 - [The state of post-quantum cryptography in Zig](https://00f.net/2026/12/09/post-quantum-cryptography-in-zig/) - Frank Denis surveys post-quantum cryptography support in Zig's standard library
 * 2026-12-04 - [Zig Devlog: Package Conflict Management and Build System Documentation](https://ziglang.org/devlog/2026/) - Andrew Kelley on dependency conflict resolution (selection vs. namespacing/exemption), maker-process refactors, and official build system documentation
 * 2026-11-06 - [Libghostty 1.0](https://mitchellh.com/writing/libghostty-1-0) - `libghostty-vt` reaches 1.0 with a stable C ABI; already powers the terminal in JetBrains IDEs (12.5M+ users) and has bindings for Rust, Go, Swift, Python, and more
 * 2026-11-03 - [Zig 0.17.1 Released](https://ziglang.org/news/0.17.1-released/) - Bug fix release addressing 57+ issues reported after the 0.17.0 release
@@ -137,6 +140,7 @@ Older podcasts (2024 and earlier) have been moved to the [archive](archive/).
 * [Migrating cmdtest from Zig 0.15 to 0.16](https://probablyrevert.com/blog/2026-06-23-migrating-cmdtest-zig-015-to-016) - Hands-on migration notes: explicit `Io` parameters, `process.spawn`, `MultiReader`, and the `std.process.Init` struct
 * [Avoid Public Functions Calling Other Public Functions](https://matklad.github.io/2026/10/29/pub-calls-pub.html) - matklad on API layering in TigerStyle codebases: keep public functions as thin entry points that delegate to internal implementations
 * [Precedence levels are dead; long live precedence sets](https://www.corsix.org/content/precedence-levels-are-dead) - Deep dive into Zig's parser overhaul replacing linear precedence levels with bitwise precedence sets
+* [We Have Traits at Home](https://www.axelmagn.com/blog/202610-zig-traits/) - Implementing explicit compile-time trait contracts in Zig using `comptime` structs instead of dynamic dispatch or ad-hoc `anytype`
 
 ## Best Practices/Style Guides
 
@@ -302,7 +306,14 @@ See repos [nrdmn/awesome-zig](https://github.com/nrdmn/awesome-zig) & [zigcc/awe
 * [csvql](https://github.com/melihbirim/csvql) - CSV SQL query engine CLI aimed at AI agents
 * [oxwm](https://github.com/tonybanters/oxwm) - A window manager written in Zig
 * [Rex](https://mitchellh.com/writing/superlogical) - Superlogical's terminal multiplexer by Mitchell Hashimoto, public beta on macOS (Oct 2026)
-* [TensorFold](https://github.com/ashhart/TensorFold) - Pure Zig LLM inference engine with Metal/CUDA/Vulkan backends (1.5K stars)
+* [TensorFold](https://github.com/ashhart/TensorFold) - Pure Zig LLM inference engine with Metal/CUDA/Vulkan backends (2.7K stars)
+* [nanolight](https://github.com/justrach/nanolight) - macOS ⌘Space launcher built in Zig with nanoui (418 stars)
+* [nanoattention](https://github.com/justrach/nanoattention) - Native Zig and Metal inference for Flint with checked execution contracts (328 stars)
+* [larperCord](https://github.com/RshaCuDeVidro/larperCord) - Native Discord client (~100MB RAM) written in Zig with theme-driven UI (324 stars)
+* [oi](https://github.com/egoist/oi) - Terminal coding agent written in Zig (179 stars)
+* [tatami](https://github.com/gakonst/tatami) - Tiling window manager for macOS written from scratch in Zig (131 stars)
+* [hyper9](https://github.com/progrium/hyper9) - Run isolated Plan 9 and Linux executables anywhere, fast (112 stars)
+* [mote](https://github.com/ddalcu/mote) - Small Zig + Metal inference engine and terminal coding agent for Qwen4-35B-A3B on Apple Silicon (70 stars)
 * [zwanzig](https://github.com/forketyfork/zwanzig) - Static analyzer and linter for Zig (27 stars)
 
 ## AI / Machine Learning
@@ -326,6 +337,9 @@ See repos [nrdmn/awesome-zig](https://github.com/nrdmn/awesome-zig) & [zigcc/awe
 
 ### Deep Learning & Inference
 
+* [TensorFold](https://github.com/ashhart/TensorFold) - Pure Zig LLM inference engine with Metal/CUDA/Vulkan backends and zero Python dependencies (2.7K stars)
+* [nanoattention](https://github.com/justrach/nanoattention) - Native Zig and Metal inference for Flint with checked execution contracts (328 stars)
+* [mote](https://github.com/ddalcu/mote) - Small Zig + Metal inference engine and terminal coding agent for Qwen4-35B-A3B on Apple Silicon (70 stars)
 * [zigrad](https://github.com/Marco-Christiani/zigrad) - Deep learning framework with autograd engine. 2.5x+ speedup over PyTorch on Apple Silicon. Active development (192 stars)
 * [zigTensor](https://github.com/cryptodeal/zigTensor) - Fast, flexible machine learning library in pure Zig (inspired by Flashlight)
 * [zig-ml](https://github.com/ApoorvaJ/zig-ml) - Large Language Model inference written in Zig (llama2.c port)
@@ -409,14 +423,14 @@ See repos [nrdmn/awesome-zig](https://github.com/nrdmn/awesome-zig) & [zigcc/awe
 
 ## Weekly Zig Startup Jobs
 
-Verified open startup roles involving Zig for **2026-W49**. Availability and location requirements can change; confirm the details at the linked source. This list is reviewed weekly, and closed roles are removed.
+Verified open startup roles involving Zig for **2026-W50**. Availability and location requirements can change; confirm the details at the linked source. This list is reviewed weekly, and closed roles are removed.
 
 | Startup | Zig-related role | Work model | Location | Link / X | Verified |
 | --- | --- | --- | --- | --- | --- |
-| Blacksmith | Senior Systems Engineer (Zig is one of several accepted systems languages) | Onsite | New York City, 5 days/week | [Official posting](https://jobs.ashbyhq.com/Blacksmith/7f13567d-a9ab-4231-b439-99b84584257f) | 2026-12-06 |
-| Lightpanda | Senior Software Engineer - System Programming (Zig/C++) | Remote | Paris or EU (Remote) | [Official posting](https://lightpanda.io/jobs/senior-software-engineer_system-programming) | 2026-12-06 |
-| MatX | Software Engineer - Kernels (Zig is one of several accepted languages; the primary stack is Rust) | Hybrid | Mountain View, CA, 3 days/week | [Official posting](https://jobs.ashbyhq.com/matx/8b70cc48-860a-45e9-9683-513a17e6f3d9) | 2026-12-06 |
-| Syndica | Senior Software Engineer (Zig/Rust) | Remote | Not specified | [Official posting](https://jobs.ashbyhq.com/syndica/15ab4e32-0f32-41a0-b8b0-16b6518158e9) | 2026-12-06 |
+| Blacksmith | Senior Systems Engineer (Zig is one of several accepted systems languages) | Onsite | New York City, 5 days/week | [Official posting](https://jobs.ashbyhq.com/Blacksmith/7f13567d-a9ab-4231-b439-99b84584257f) | 2026-12-13 |
+| Lightpanda | Senior Software Engineer - System Programming (Zig/C++) | Remote | Paris or EU (Remote) | [Official posting](https://lightpanda.io/jobs/senior-software-engineer_system-programming) | 2026-12-13 |
+| MatX | Software Engineer - Kernels (Zig is one of several accepted languages; the primary stack is Rust) | Hybrid | Mountain View, CA, 3 days/week | [Official posting](https://jobs.ashbyhq.com/matx/8b70cc48-860a-45e9-9683-513a17e6f3d9) | 2026-12-13 |
+| Syndica | Senior Software Engineer (Zig/Rust) | Remote | Not specified | [Official posting](https://jobs.ashbyhq.com/syndica/15ab4e32-0f32-41a0-b8b0-16b6518158e9) | 2026-12-13 |
 
 ## Connection
 
